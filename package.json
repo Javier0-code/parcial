@@ -1,0 +1,21 @@
+{
+  "name": "shipping-cost-calculator",
+  "version": "1.0.0",
+  "description": "A web application to calculate shipping costs based on weight, distance, and discount codes.",
+  "main": "src/scripts/app.js",
+  "scripts": {
+    "start": "live-server src"
+  },
+  "keywords": [
+    "shipping",
+    "calculator",
+    "cost",
+    "web"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "live-server": "^1.2.1"
+  }
+}

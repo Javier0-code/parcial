@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Costo de Envío</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <h1>Calculadora de Costo de Envío</h1>
+    <form id="shippingForm">
+        <table>
+            <tbody>
+                <tr>
+                    <td>Nombre del cliente:</td>
+                    <td><input type="text" id="nombre" required></td>
+                </tr>
+                <tr>
+                    <td>Peso del paquete (kg):</td>
+                    <td><input type="number" id="peso" min="0.01" step="0.01" required></td>
+                </tr>
+                <tr>
+                    <td>Distancia (km):</td>
+                    <td><input type="number" id="distancia" min="1" required></td>
+                </tr>
+                <tr>
+                    <td>Código de descuento:</td>
+                    <td><input type="text" id="descuento"></td>
+                </tr>
+                <tr>
+                    <td colspan="2"><input type="submit" value="Calcular"></td>
+                </tr>
+            </tbody>
+        </table>
+    </form>
+    <div id="resultSection" style="display:none;">
+        <h2>Resultado</h2>
+        <p id="resultCustomerName"></p>
+        <p id="resultCostWeight"></p>
+        <p id="resultCostDistance"></p>
+        <p id="resultSubtotal"></p>
+        <p id="resultDiscount"></p>
+        <p id="resultTax"></p>
+        <p id="resultTotal"></p>
+    </div>
+    <script src="scripts/app.js"></script>
+</body>
+</html>
